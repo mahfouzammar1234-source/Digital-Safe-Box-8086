@@ -1,0 +1,14 @@
+# EMU8086 generated files
+*.exe
+*.obj
+*.bak
+*.tmp
+*.lst
+*.map
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
